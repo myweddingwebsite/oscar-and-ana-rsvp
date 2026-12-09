@@ -1,6 +1,6 @@
 # Wedding RSVP — Oscar & Ana
 
-Espresso & Nudes · Espresso Brown, Ivory, Nudes
+Vintage European Romance (old-money elegance) · Espresso Brown, Ivory, Nudes
 Wedding: **February 25, 2028** · RSVP deadline: **December 15, 2027**
 
 This version runs on **Vercel Functions + Neon Postgres**, not Google Apps Script.

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cinzel:wght@400;500;600&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
   <style>
-    /* Espresso &amp; Nudes — espresso brown · mocha · ivory · nude · blush nude */
+    /* Vintage European Romance · old-money elegance — espresso brown · mocha · ivory · nude · blush nude */
     html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
     :root {
       --sage-deep: #3B2A20;
@@ -51,9 +51,9 @@
     .bg-glow { position: fixed; pointer-events: none; z-index: 0; }
     .bg-glow-1, .bg-glow-2 { width: 340px; height: 340px; opacity: 0.55; background-repeat: no-repeat; background-size: contain; }
     .bg-glow-1 { top: -60px; left: -90px; transform: rotate(-20deg);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23C9A991' stroke-width='1.4'%3E%3Cpath d='M20 190 Q90 110 185 20'/%3E%3Cpath d='M45 162 Q30 120 8 105 M45 162 Q80 150 98 168 M70 136 Q55 92 32 78 M70 136 Q105 128 124 146 M96 108 Q84 66 60 50 M96 108 Q130 102 150 118 M122 80 Q112 44 92 26 M122 80 Q152 76 170 90'/%3E%3C/g%3E%3C/svg%3E"); }
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23C9A991' stroke-width='1.3'%3E%3Cpath d='M20 180 C60 170 70 120 110 110 C150 100 170 130 150 150 C135 165 115 150 125 135 C132 125 145 132 140 140'/%3E%3Cpath d='M110 110 C100 70 130 40 170 30 C190 25 195 50 178 54 C166 57 162 44 172 42'/%3E%3Cpath d='M70 140 C50 120 40 90 60 70 C75 55 95 70 82 82 C74 89 66 80 72 76'/%3E%3C/g%3E%3C/svg%3E"); }
     .bg-glow-2 { bottom: -70px; right: -90px; transform: rotate(160deg);
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23D8BEAA' stroke-width='1.4'%3E%3Cpath d='M20 190 Q90 110 185 20'/%3E%3Cpath d='M45 162 Q30 120 8 105 M45 162 Q80 150 98 168 M70 136 Q55 92 32 78 M70 136 Q105 128 124 146 M96 108 Q84 66 60 50 M96 108 Q130 102 150 118 M122 80 Q112 44 92 26 M122 80 Q152 76 170 90'/%3E%3C/g%3E%3C/svg%3E"); }
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Cg fill='none' stroke='%23D8BEAA' stroke-width='1.3'%3E%3Cpath d='M20 180 C60 170 70 120 110 110 C150 100 170 130 150 150 C135 165 115 150 125 135 C132 125 145 132 140 140'/%3E%3Cpath d='M110 110 C100 70 130 40 170 30 C190 25 195 50 178 54 C166 57 162 44 172 42'/%3E%3Cpath d='M70 140 C50 120 40 90 60 70 C75 55 95 70 82 82 C74 89 66 80 72 76'/%3E%3C/g%3E%3C/svg%3E"); }
 
     /* ===== CARD ===== */
     .card-wrap { position: relative; z-index: 2; max-width: 560px; margin: 0 auto; }
@@ -70,16 +70,20 @@
         radial-gradient(ellipse 80% 70% at 50% 0%, rgba(201,169,145,0.28) 0%, transparent 70%),
         linear-gradient(180deg, #F6EEE5 0%, var(--ivory) 100%);
     }
-    .leaf-corner { position: absolute; width: 132px; height: 132px; pointer-events: none; z-index: 1; }
-    .leaf-corner.tl { top: -6px; left: -6px; }
-    .leaf-corner.tr { top: -6px; right: -6px; transform: scaleX(-1); }
+    .leaf-corner { position: absolute; width: 118px; height: 118px; pointer-events: none; z-index: 1; }
+    .leaf-corner.tl { top: 2px; left: 2px; }
+    .leaf-corner.tr { top: 2px; right: 2px; transform: scaleX(-1); }
     .leaf-corner svg { width: 100%; height: 100%; display: block; }
     .leaf-corner .sway { transform-origin: 8% 8%; animation: leafSway 7s ease-in-out infinite; }
     .leaf-corner.tr .sway { animation-delay: -3.5s; }
-    @keyframes leafSway { 0%,100% { transform: rotate(0deg); } 50% { transform: rotate(3deg); } }
+    @keyframes leafSway { 0%,100% { opacity: 1; } 50% { opacity: .82; } }
 
     .grace { position: relative; z-index: 2; }
-    .grace-caps { font-family: 'Cinzel', serif; font-size: 13px; font-weight: 500; letter-spacing: 0.42em; text-indent: 0.42em; color: var(--gold); }
+    .crest { position: relative; z-index: 2; width: 92px; margin: 0 auto 10px; }
+    .crest svg { width: 100%; height: auto; display: block; }
+    /* vintage double rule inside the card */
+    .card::after { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(176,138,114,0.38); border-radius: 14px; pointer-events: none; z-index: 3; }
+    .grace-caps { font-family: 'Cinzel', serif; font-size: 12px; font-weight: 500; letter-spacing: 0.42em; text-indent: 0.42em; color: var(--gold); }
     .names-line { position: relative; z-index: 2; margin: 14px 0 8px; display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap; gap: 0 0.12em; }
     .couple-name { font-family: 'Pinyon Script', cursive; font-size: clamp(42px, 11vw, 56px); line-height: 1.15; color: var(--sage-dark); padding: 0 0.04em 0.08em; }
     .couple-amp  { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 6.5vw, 32px); color: var(--gold); margin: 0 0.06em; }
@@ -100,8 +104,9 @@
     /* ===== BANDS ===== */
     .tagline-band, .deadline-band {
       position: relative; z-index: 2; text-align: center; padding: 18px 26px;
-      background: var(--sage-green);
+      background: linear-gradient(180deg, #5A4032 0%, var(--sage-green) 50%, #5A4032 100%);
       border-top: 1px solid rgba(216,190,170,0.6); border-bottom: 1px solid rgba(216,190,170,0.6);
+      box-shadow: inset 0 0 0 5px var(--sage-green), inset 0 0 0 6px rgba(233,207,195,0.45);
     }
     .tagline-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 18px; line-height: 1.5; color: #F6ECE2; }
     .tagline-text strong { display: block; font-family: 'Jost', sans-serif; font-style: normal; font-weight: 500; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #F3E4D6; margin-top: 4px; }
@@ -192,7 +197,7 @@
     .page-footer { position: relative; z-index: 2; text-align: center; padding: 18px 20px 30px; }
     .page-footer p { font-family: 'Cinzel', serif; font-size: 11.5px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); }
 
-    /* ===== FALLING NUDE PETALS & ESPRESSO LEAVES ===== */
+    /* ===== FALLING ROSE PETALS (nude & blush) ===== */
     .card > .falling-flowers { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
     .ff { position: absolute; top: -30px; width: var(--sz); height: var(--sz); opacity: 0.85;
       animation: ffFall var(--dur) linear var(--delay) infinite; }
@@ -265,30 +270,49 @@
 
       <div class="card-header">
         <div class="leaf-corner tl" aria-hidden="true">
-          <svg viewBox="0 0 140 140"><g class="sway">
-            <path d="M6 6 C40 4 84 22 104 58 C80 66 46 56 26 40 C14 30 8 18 6 6Z" fill="#D8BEAA"/>
-            <path d="M6 6 C34 20 66 38 104 58" stroke="#FCF9F2" stroke-width="1.3" fill="none"/>
-            <path d="M6 6 C4 40 20 84 56 106 C64 82 56 48 40 28 C30 16 18 8 6 6Z" fill="#B08A72"/>
-            <path d="M6 6 C20 34 38 66 56 106" stroke="#FCF9F2" stroke-width="1.3" fill="none"/>
-            <path d="M8 8 C30 28 58 52 82 96" stroke="#6B4E3D" stroke-width="1" fill="none" opacity=".7"/>
-            <g transform="translate(82 96) scale(1.15)"><g fill="#FCF9F2" stroke="#E4CFBF" stroke-width=".6">
-              <ellipse cx="0" cy="-7" rx="4.2" ry="7.5"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(288)"/></g>
-              <circle r="2.8" fill="#6B4E3D"/></g>
+          <svg viewBox="0 0 140 140"><g class="sway" fill="none" stroke-linecap="round">
+            <path d="M10 10 H86 M10 10 V86" stroke="#B08A72" stroke-width="1.2"/>
+            <path d="M16 16 H62 M16 16 V62" stroke="#D8BEAA" stroke-width=".8"/>
+            <path d="M10 10 C34 14 46 30 40 44 C35 55 22 50 26 40 C29 33 38 35 37 41" stroke="#6B4E3D" stroke-width="1.3"/>
+            <path d="M10 10 C14 34 30 46 44 40" stroke="#6B4E3D" stroke-width="1.1" opacity=".75"/>
+            <path d="M44 40 C60 36 70 22 86 24 C96 26 96 38 88 38 C82 38 82 31 87 31" stroke="#B08A72" stroke-width="1.1"/>
+            <path d="M40 44 C36 60 22 70 24 86 C26 96 38 96 38 88 C38 82 31 82 31 87" stroke="#B08A72" stroke-width="1.1"/>
+            <path d="M48 48 C56 56 64 60 74 60 M48 48 C56 56 60 64 60 74" stroke="#C9A991" stroke-width=".9"/>
+            <g transform="translate(48 48)"><g fill="#E9CFC3" stroke="#B08A72" stroke-width=".7">
+              <circle cx="0" cy="-5" r="4.2"/><circle cx="4.8" cy="-1.5" r="4.2"/><circle cx="3" cy="4" r="4.2"/><circle cx="-3" cy="4" r="4.2"/><circle cx="-4.8" cy="-1.5" r="4.2"/></g>
+              <circle r="2.6" fill="#FCF9F2" stroke="#6B4E3D" stroke-width=".7"/></g>
+            <circle cx="10" cy="10" r="3" fill="#6B4E3D"/>
           </g></svg>
         </div>
         <div class="leaf-corner tr" aria-hidden="true">
-          <svg viewBox="0 0 140 140"><g class="sway">
-            <path d="M6 6 C40 4 84 22 104 58 C80 66 46 56 26 40 C14 30 8 18 6 6Z" fill="#D8BEAA"/>
-            <path d="M6 6 C34 20 66 38 104 58" stroke="#FCF9F2" stroke-width="1.3" fill="none"/>
-            <path d="M6 6 C4 40 20 84 56 106 C64 82 56 48 40 28 C30 16 18 8 6 6Z" fill="#B08A72"/>
-            <path d="M6 6 C20 34 38 66 56 106" stroke="#FCF9F2" stroke-width="1.3" fill="none"/>
-            <path d="M8 8 C30 28 58 52 82 96" stroke="#6B4E3D" stroke-width="1" fill="none" opacity=".7"/>
-            <g transform="translate(82 96) scale(1.15)"><g fill="#FCF9F2" stroke="#E4CFBF" stroke-width=".6">
-              <ellipse cx="0" cy="-7" rx="4.2" ry="7.5"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(72)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(144)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(216)"/><ellipse cx="0" cy="-7" rx="4.2" ry="7.5" transform="rotate(288)"/></g>
-              <circle r="2.8" fill="#6B4E3D"/></g>
+          <svg viewBox="0 0 140 140"><g class="sway" fill="none" stroke-linecap="round">
+            <path d="M10 10 H86 M10 10 V86" stroke="#B08A72" stroke-width="1.2"/>
+            <path d="M16 16 H62 M16 16 V62" stroke="#D8BEAA" stroke-width=".8"/>
+            <path d="M10 10 C34 14 46 30 40 44 C35 55 22 50 26 40 C29 33 38 35 37 41" stroke="#6B4E3D" stroke-width="1.3"/>
+            <path d="M10 10 C14 34 30 46 44 40" stroke="#6B4E3D" stroke-width="1.1" opacity=".75"/>
+            <path d="M44 40 C60 36 70 22 86 24 C96 26 96 38 88 38 C82 38 82 31 87 31" stroke="#B08A72" stroke-width="1.1"/>
+            <path d="M40 44 C36 60 22 70 24 86 C26 96 38 96 38 88 C38 82 31 82 31 87" stroke="#B08A72" stroke-width="1.1"/>
+            <path d="M48 48 C56 56 64 60 74 60 M48 48 C56 56 60 64 60 74" stroke="#C9A991" stroke-width=".9"/>
+            <g transform="translate(48 48)"><g fill="#E9CFC3" stroke="#B08A72" stroke-width=".7">
+              <circle cx="0" cy="-5" r="4.2"/><circle cx="4.8" cy="-1.5" r="4.2"/><circle cx="3" cy="4" r="4.2"/><circle cx="-3" cy="4" r="4.2"/><circle cx="-4.8" cy="-1.5" r="4.2"/></g>
+              <circle r="2.6" fill="#FCF9F2" stroke="#6B4E3D" stroke-width=".7"/></g>
+            <circle cx="10" cy="10" r="3" fill="#6B4E3D"/>
           </g></svg>
         </div>
 
+        <div class="crest" aria-hidden="true"><svg viewBox="0 0 120 92">
+          <g fill="none" stroke="#B08A72" stroke-width="1.1">
+            <ellipse cx="60" cy="44" rx="27" ry="32"/><ellipse cx="60" cy="44" rx="23" ry="28" stroke="#D8BEAA" stroke-width=".8"/>
+            <path d="M33 54 C22 46 20 30 28 18 M87 54 C98 46 100 30 92 18"/>
+          </g>
+          <g fill="#C9A991">
+            <ellipse cx="27" cy="44" rx="5" ry="2" transform="rotate(-70 27 44)"/><ellipse cx="24" cy="33" rx="5" ry="2" transform="rotate(-50 24 33)"/><ellipse cx="25" cy="22" rx="4.5" ry="1.8" transform="rotate(-25 25 22)"/>
+            <ellipse cx="93" cy="44" rx="5" ry="2" transform="rotate(70 93 44)"/><ellipse cx="96" cy="33" rx="5" ry="2" transform="rotate(50 96 33)"/><ellipse cx="95" cy="22" rx="4.5" ry="1.8" transform="rotate(25 95 22)"/>
+          </g>
+          <path d="M50 10 L54 4 L60 9 L66 4 L70 10 Z" fill="#B08A72"/>
+          <text x="60" y="52" text-anchor="middle" font-family="Pinyon Script, cursive" font-size="24" fill="#4A3428">O<tspan font-family="Cormorant Garamond, serif" font-style="italic" font-size="13" fill="#B08A72" dx="1" dy="-1">&amp;</tspan><tspan dx="1" dy="1">A</tspan></text>
+          <path d="M44 82 Q60 74 76 82" fill="none" stroke="#B08A72" stroke-width="1"/><circle cx="60" cy="80" r="2" fill="#6B4E3D"/>
+        </svg></div>
         <p class="grace grace-caps">THE WEDDING OF</p>
         <div class="names-line">
           <span class="couple-name">Oscar</span><span class="couple-amp">&amp;</span><span class="couple-name">Ana</span>
@@ -831,10 +855,10 @@
 <script>
 (function(){
   var box=document.querySelector('.falling-flowers'); if(!box) return;
-  var leaf='<svg viewBox="0 0 24 24"><path d="M12 1 C19 6 20 15 12 23 C4 15 5 6 12 1Z" fill="COL"/><path d="M12 3 L12 21" stroke="#FCF9F2" stroke-width=".7" opacity=".6"/></svg>';
+  var leaf='<svg viewBox="0 0 24 24"><path d="M12 22 C4 17 2 9 6 4 C8 2 11 3 12 6 C13 3 16 2 18 4 C22 9 20 17 12 22Z" fill="COL"/><path d="M12 20 C10 14 10 10 12 7" stroke="#FCF9F2" stroke-width=".6" fill="none" opacity=".5"/></svg>';
   var plum='<svg viewBox="-12 -12 24 24"><g fill="COL"><ellipse cx="0" cy="-5.5" rx="3.4" ry="6"/><ellipse cx="0" cy="-5.5" rx="3.4" ry="6" transform="rotate(72)"/><ellipse cx="0" cy="-5.5" rx="3.4" ry="6" transform="rotate(144)"/><ellipse cx="0" cy="-5.5" rx="3.4" ry="6" transform="rotate(216)"/><ellipse cx="0" cy="-5.5" rx="3.4" ry="6" transform="rotate(288)"/></g><circle r="2.2" fill="#B08A72"/></svg>';
-  var leafCols=['#C9A991','#D8BEAA','#B08A72','#8A6A55'], plumCols=['#FFFFFF','#F1E2D4','#E9CFC3'];
-  var n=window.innerWidth<540?11:16;
+  var leafCols=['#E9CFC3','#D8BEAA','#C9A991','#C29484'], plumCols=['#FFFFFF','#F1E2D4','#E9CFC3'];
+  var n=window.innerWidth<540?9:13;
   for(var i=0;i<n;i++){
     var el=document.createElement('span'), isPlum=(i%3===0);
     el.className='ff';
